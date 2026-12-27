@@ -1,5 +1,12 @@
 # CBD experimental powder diffraction · Same-file edition
 
+## Dataset availability
+
+**Download the PCDB dataset from Zenodo:** [10.5281/zenodo.25690533](https://doi.org/10.5281/zenodo.25690533).
+
+This GitHub repository contains the source code, test scripts, and Python dependency list for the data extraction and validation workflow. The complete dataset and accompanying data documentation are distributed through Zenodo. References below to files in `dataset/`, `metadata/`, `reports/`, `config/`, and `raw/` refer to the dataset package rather than files hosted in this code repository. Download and extract the dataset to access those resources.
+
+
 **1,405 observed series from 1,267 COD records** · 12,011,746 coordinate–intensity pairs · 1,259 distinct XY series by exact content
 
 [Open the CSV](metadata/manifest.csv) · [Open the Excel copy](metadata/manifest.xlsx) · [See the workflow](reports/profile_selection_workflow.png) · [View one observed scan](dataset/CBD_000001/profile.png) · [Read the validation results](reports/final_validation.json)
